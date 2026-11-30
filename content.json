@@ -7,10 +7,10 @@
    "items": [
     {
      "t": "pdf",
-     "en": "ASHA INCENTIVE PROVISIONS 2024-26",
-     "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/ASHA_Incentive_2024-26.pdf",
-     "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/ASHA_Incentive_2024-26_cover.jpg",
-     "or": "ଆଶା ପ୍ରୋତ୍ସାହନ ରାଶି ୨୦୨୪-୨୬"
+     "en": "ASHA INCENTIVE PROVISIONS 2026-27",
+     "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/ASHA_Incentive_2026-27.pdf",
+     "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/ASHA_Incentive_2026-27_cover.jpg",
+     "or": "ଆଶା ପ୍ରୋତ୍ସାହନ ରାଶି ୨୦୨୬-୨୭"
     }
    ],
    "or": "ଆଶା ପ୍ରୋତ୍ସାହନ"
@@ -487,6 +487,13 @@
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/AMLAN_Poster.pdf",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/AMLAN_Poster_cover.jpg",
      "or": "ଅମ୍ଳାନ - ଆନିମିଆ ମୁକ୍ତ ଲକ୍ଷ୍ୟ ଅଭିଯାନ ପୋଷ୍ଟର"
+    },
+    {
+     "t": "pdf",
+     "en": "AMLAN TRAINING PRESENTATION",
+     "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/AMLAN_Training_Presentation.pdf",
+     "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/AMLAN_Training_Presentation_cover.jpg",
+     "or": "ଅମ୍ଳାନ ତାଲିମ ଉପସ୍ଥାପନା"
     }
    ],
    "or": "ଅମ୍ଳାନ (ଆନେମିଆ ନିୟନ୍ତ୍ରଣ)"
