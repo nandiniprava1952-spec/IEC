@@ -34,6 +34,7 @@ for r in rows:
         url=m.group(1)
         pdf=url.lower().endswith('.pdf')
         it=dict(t='pdf' if pdf else 'image',en=en,or_=od,url=url,thumb=(BASE+img if pdf and img else url if not pdf else ''))
+        if url.endswith('AMLAN_Training_Presentation.pdf'): it['url_or']=url.replace('.pdf','_Odia.pdf')  # Odia toggle
     by[sid]['items'].append(it)
 secs=[s for s in secs if s['items']]
 for s in secs: s['or']=s.pop('or_'); [i.__setitem__('or',i.pop('or_')) for i in s['items']]
