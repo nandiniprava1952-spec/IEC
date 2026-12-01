@@ -16,7 +16,6 @@ input[type=search]{width:100%;padding:12px;border:1px solid var(--bd);border-rad
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 .card{position:relative;display:flex;flex-direction:column;gap:2px;min-height:118px;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px;text-align:left;color:var(--tx);cursor:pointer;font:inherit}
 .ortl{margin:4px 0 14px;padding:10px 14px;border-radius:12px;border-left:6px solid var(--pri);background:rgba(250,204,21,.28);color:var(--tx);font-size:1.45rem;font-weight:800;line-height:1.35}
-.lg{display:flex;gap:6px;margin-top:6px}.lg button{border:1.5px solid var(--pri);background:transparent;color:var(--pri);border-radius:999px;padding:3px 12px;font-size:.8rem;font-weight:700}.lg button[data-or]{background:var(--pri);color:#fff}
 .card .or{font-size:1.1rem;font-weight:800;line-height:1.3;color:var(--pri);margin-top:6px}.card .en{font-size:.78rem;color:var(--mut);font-weight:400}
 .cnt{position:absolute;top:10px;right:10px;min-width:26px;height:26px;padding:0 7px;border-radius:13px;background:var(--pri);color:#fff;font:700 .8rem/26px system-ui,sans-serif;text-align:center}
 .card .ic{font-size:1.9rem;line-height:1}.sub{color:var(--mut)}
@@ -61,6 +60,7 @@ main{padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env
 #lb button{width:44px;height:44px;background:#0009;color:#fff;font-size:1.2rem;box-shadow:0 0 0 1px #fff6}
 @media(max-width:360px){.grid{grid-template-columns:1fr}}
 @media(min-width:700px){.grid{grid-template-columns:repeat(4,1fr)}}
+.lg{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}.lg button{min-height:40px;padding:6px 16px;border-radius:999px;border:2px solid var(--pri);background:transparent;color:var(--pri);font:700 .95rem system-ui,sans-serif;cursor:pointer}.lg button.on{background:var(--pri);color:#fff}
 header,.pvb{background:#1f5fbf}
 #ttl{cursor:pointer}
 .net{display:inline-flex;align-items:center;gap:6px;flex:none;white-space:nowrap;font:700 11px/1 system-ui,sans-serif;padding:6px 9px;border-radius:99px;background:rgba(0,0,0,.28);color:#fff}.net i{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.35);transition:background .25s,box-shadow .25s}.net.off i{background:#facc15;box-shadow:0 0 0 3px rgba(250,204,21,.35)}</style></head><body>
@@ -104,8 +104,8 @@ function section(id){
 }
 function itemHTML(i,n){
   const th=i.thumb?`<img class=th loading=lazy src="${esc(i.thumb)}" alt="" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'th',textContent:'${TI[i.t]}'}))">`:`<div class=th>${TI[i.t]}</div>`;
-  return `<div class=item data-u="${esc(i.url)}" data-t="${i.t}"><div>${th}</div><div style="flex:1;min-width:0"><b class=or><span class=badge>${i.t.toUpperCase()}</span> ${esc(i.or||i.en)}</b><small class=en>${esc(i.en)}</small>${i.url_or?`<span class=lg><button type=button data-u="${esc(i.url)}">English</button><button type=button data-u="${esc(i.url_or)}" data-or=1>ଓଡ଼ିଆ</button></span>`:''}<span class=slot></span></div></div>`}
-function bind(root,items){root.querySelectorAll('.item').forEach(el=>{el.onclick=()=>open(el);el.querySelectorAll('.lg button').forEach(b=>b.onclick=e=>{e.stopPropagation();openPdf(b.dataset.u,el.querySelector('.en').textContent+(b.dataset.or?' (ଓଡ଼ିଆ)':''))})})}
+  return `<div class=item data-u="${esc(i.url)}" data-uor="${esc(i.url)}" data-uen="${esc(i.en_url||'')}" data-t="${i.t}"><div>${th}</div><div style="flex:1;min-width:0"><b class=or><span class=badge>${i.t.toUpperCase()}</span> ${esc(i.or||i.en)}</b><small class=en>${esc(i.en)}</small>${i.en_url?`<span class=lg role=group aria-label="Language"><button type=button data-l=en aria-pressed=false>English</button><button type=button data-l=or class=on aria-pressed=true>ଓଡ଼ିଆ</button></span>`:''}<span class=slot></span></div></div>`}
+function bind(root,items){root.querySelectorAll('.item').forEach(el=>{el.onclick=()=>open(el);el.querySelectorAll('.lg button').forEach(b=>b.onclick=ev=>{ev.stopPropagation();el.dataset.u=b.dataset.l==='en'?el.dataset.uen:el.dataset.uor;el.querySelectorAll('.lg button').forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)})})})}
 async function open(el){
   const u=el.dataset.u,t=el.dataset.t;
   if(t==='image'){ovOpen();$('#lb img').src=u;$('#lb').style.display='block'}
@@ -145,7 +145,7 @@ $('#pvp').onclick=()=>{if(pdf&&zoom<3){zoom+=.5;draw()}};$('#pvm').onclick=()=>{
 $('#lb').onclick=()=>ovBack(closeLb);
 $('#back').onclick=()=>history.length>1?history.back():location.hash='';
 $('#save').onclick=async()=>{
-  const urls=[...new Set(D.sections.flatMap(s=>s.items.flatMap(i=>i.t==='image'||i.t==='pdf'?[i.url,i.url_or,i.thumb]:[i.thumb])).filter(Boolean))];
+  const urls=[...new Set(D.sections.flatMap(s=>s.items.flatMap(i=>i.t==='image'||i.t==='pdf'?[i.url,i.en_url,i.thumb]:[i.thumb])).filter(Boolean))];
   const b=$('#save');let n=0,fail=0;b.disabled=true;
   for(let i=0;i<urls.length;i+=4)await Promise.all(urls.slice(i,i+4).map(u=>fetch(u,{mode:u.endsWith('.pdf')?'cors':'no-cors'}).catch(()=>fail++).finally(()=>{b.textContent=`⬇ ${++n}/${urls.length}`})));
   b.disabled=false;b.textContent='⬇';alert(fail?`Saved with ${fail} failures — try again on better network.`:'Saved for offline use ✓ / ଅଫଲାଇନ୍ ପାଇଁ ସେଭ୍ ହେଲା');
