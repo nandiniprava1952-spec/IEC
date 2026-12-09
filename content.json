@@ -71,43 +71,43 @@
     {
      "t": "image",
      "en": "EDD CALENDAR – JANUARY & FEBRUARY",
-     "url": "training/edd/jan-feb.jpg",
-     "thumb": "training/edd/jan-feb_thumb.jpg",
+     "url": "training/edd/jan-feb-v2.jpg",
+     "thumb": "training/edd/jan-feb-v2_thumb.jpg",
      "or": "ସମ୍ଭାବ୍ୟ ପ୍ରସବ ତାରିଖ କ୍ୟାଲେଣ୍ଡର – ଜାନୁୟାରୀ ଓ ଫେବୃଆରୀ"
     },
     {
      "t": "image",
      "en": "EDD CALENDAR – MARCH & APRIL",
-     "url": "training/edd/mar-apr.jpg",
-     "thumb": "training/edd/mar-apr_thumb.jpg",
+     "url": "training/edd/mar-apr-v2.jpg",
+     "thumb": "training/edd/mar-apr-v2_thumb.jpg",
      "or": "ସମ୍ଭାବ୍ୟ ପ୍ରସବ ତାରିଖ କ୍ୟାଲେଣ୍ଡର – ମାର୍ଚ୍ଚ ଓ ଅପ୍ରେଲ"
     },
     {
      "t": "image",
      "en": "EDD CALENDAR – MAY & JUNE",
-     "url": "training/edd/may-jun.jpg",
-     "thumb": "training/edd/may-jun_thumb.jpg",
+     "url": "training/edd/may-jun-v2.jpg",
+     "thumb": "training/edd/may-jun-v2_thumb.jpg",
      "or": "ସମ୍ଭାବ୍ୟ ପ୍ରସବ ତାରିଖ କ୍ୟାଲେଣ୍ଡର – ମଇ ଓ ଜୁନ"
     },
     {
      "t": "image",
      "en": "EDD CALENDAR – JULY & AUGUST",
-     "url": "training/edd/jul-aug.jpg",
-     "thumb": "training/edd/jul-aug_thumb.jpg",
+     "url": "training/edd/jul-aug-v2.jpg",
+     "thumb": "training/edd/jul-aug-v2_thumb.jpg",
      "or": "ସମ୍ଭାବ୍ୟ ପ୍ରସବ ତାରିଖ କ୍ୟାଲେଣ୍ଡର – ଜୁଲାଇ ଓ ଅଗଷ୍ଟ"
     },
     {
      "t": "image",
      "en": "EDD CALENDAR – SEPTEMBER & OCTOBER",
-     "url": "training/edd/sep-oct.jpg",
-     "thumb": "training/edd/sep-oct_thumb.jpg",
+     "url": "training/edd/sep-oct-v2.jpg",
+     "thumb": "training/edd/sep-oct-v2_thumb.jpg",
      "or": "ସମ୍ଭାବ୍ୟ ପ୍ରସବ ତାରିଖ କ୍ୟାଲେଣ୍ଡର – ସେପ୍ଟେମ୍ବର ଓ ଅକ୍ଟୋବର"
     },
     {
      "t": "image",
      "en": "EDD CALENDAR – NOVEMBER & DECEMBER",
-     "url": "training/edd/nov-dec.jpg",
-     "thumb": "training/edd/nov-dec_thumb.jpg",
+     "url": "training/edd/nov-dec-v2.jpg",
+     "thumb": "training/edd/nov-dec-v2_thumb.jpg",
      "or": "ସମ୍ଭାବ୍ୟ ପ୍ରସବ ତାରିଖ କ୍ୟାଲେଣ୍ଡର – ନଭେମ୍ବର ଓ ଡିସେମ୍ବର"
     }
    ],
@@ -120,8 +120,8 @@
     {
      "t": "pdf",
      "en": "ASHA INCENTIVE PROVISIONS 2026-27",
-     "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/ASHA_Incentive_2026-27.pdf",
-     "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/ASHA_Incentive_2026-27_cover.jpg",
+     "url": "docs/ASHA_Incentive_2026-27.pdf",
+     "thumb": "docs/ASHA_Incentive_2026-27_cover.jpg",
      "or": "ଆଶା ପ୍ରୋତ୍ସାହନ ରାଶି ୨୦୨୬-୨୭"
     }
    ],
