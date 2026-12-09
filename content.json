@@ -2,6 +2,111 @@
  "base": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/",
  "sections": [
   {
+   "id": "training",
+   "en": "Training",
+   "items": [
+    {
+     "t": "pdf",
+     "en": "PALLIATIVE CARE – TRAINER GUIDE",
+     "url": "training/palliative-care.pdf",
+     "thumb": "training/palliative-care_cover.jpg",
+     "or": "ଉପଶମ ନିମନ୍ତେ ଯତ୍ନ – ପ୍ରଶିକ୍ଷକଙ୍କ ମାର୍ଗଦର୍ଶିକା"
+    },
+    {
+     "t": "pdf",
+     "en": "ORAL CARE – ASHA TRAINING BOOK",
+     "url": "training/oral-care.pdf",
+     "thumb": "training/oral-care_cover.jpg",
+     "or": "ମୁଖ ଗହ୍ୱର ଯତ୍ନ – ଆଶା ପ୍ରଶିକ୍ଷଣ ପୁସ୍ତିକା"
+    },
+    {
+     "t": "pdf",
+     "en": "EYE CARE – ASHA TRAINING BOOK",
+     "url": "training/eye-care.pdf",
+     "thumb": "training/eye-care_cover.jpg",
+     "or": "ଚକ୍ଷୁର ଯତ୍ନ – ଆଶା ପ୍ରଶିକ୍ଷଣ ପୁସ୍ତିକା"
+    },
+    {
+     "t": "pdf",
+     "en": "EAR, NOSE & THROAT CARE – ASHA TRAINING BOOK",
+     "url": "training/ent-care.pdf",
+     "thumb": "training/ent-care_cover.jpg",
+     "or": "କର୍ଣ୍ଣ, ନାସା ଓ ଗଳାର ଯତ୍ନ – ଆଶା ପ୍ରଶିକ୍ଷଣ ପୁସ୍ତିକା"
+    },
+    {
+     "t": "pdf",
+     "en": "EMERGENCY CARE – ASHA TRAINING BOOK",
+     "url": "training/emergency-care.pdf",
+     "thumb": "training/emergency-care_cover.jpg",
+     "or": "ଜରୁରୀକାଳୀନ ଯତ୍ନ – ଆଶା ପ୍ରଶିକ୍ଷଣ ପୁସ୍ତିକା"
+    },
+    {
+     "t": "pdf",
+     "en": "ELDERLY CARE – TRAINER GUIDE",
+     "url": "training/elderly-care.pdf",
+     "thumb": "training/elderly-care_cover.jpg",
+     "or": "ବୟସ୍କମାନଙ୍କ ଯତ୍ନ – ପ୍ରଶିକ୍ଷକଙ୍କ ମାର୍ଗଦର୍ଶିକା"
+    },
+    {
+     "t": "pdf",
+     "en": "MENTAL, NEUROLOGICAL & SUBSTANCE USE DISORDERS CARE – ASHA TRAINING BOOK",
+     "url": "training/mns-care.pdf",
+     "thumb": "training/mns-care_cover.jpg",
+     "or": "ମାନସିକ, ସ୍ନାୟବିକ ଏବଂ ନିଷିଦ୍ଧ ମାଦକ ଦ୍ରବ୍ୟ ସେବନ ଜନିତ ବିକୃତିର ଯତ୍ନ – ଆଶା ପ୍ରଶିକ୍ଷଣ ପୁସ୍ତିକା"
+    },
+    {
+     "t": "pdf",
+     "en": "EAT RIGHT (SATHIK KHADYA) – ASHA TRAINING BOOK",
+     "url": "training/eat-right.pdf",
+     "thumb": "training/eat-right_cover.jpg",
+     "or": "ସଠିକ ଖାଦ୍ୟ – ପ୍ରଶିକ୍ଷଣ ପୁସ୍ତିକା"
+    },
+    {
+     "t": "image",
+     "en": "EDD CALENDAR – JANUARY & FEBRUARY",
+     "url": "training/edd/jan-feb.jpg",
+     "thumb": "training/edd/jan-feb_thumb.jpg",
+     "or": "ସମ୍ଭାବ୍ୟ ପ୍ରସବ ତାରିଖ କ୍ୟାଲେଣ୍ଡର – ଜାନୁୟାରୀ ଓ ଫେବୃଆରୀ"
+    },
+    {
+     "t": "image",
+     "en": "EDD CALENDAR – MARCH & APRIL",
+     "url": "training/edd/mar-apr.jpg",
+     "thumb": "training/edd/mar-apr_thumb.jpg",
+     "or": "ସମ୍ଭାବ୍ୟ ପ୍ରସବ ତାରିଖ କ୍ୟାଲେଣ୍ଡର – ମାର୍ଚ୍ଚ ଓ ଅପ୍ରେଲ"
+    },
+    {
+     "t": "image",
+     "en": "EDD CALENDAR – MAY & JUNE",
+     "url": "training/edd/may-jun.jpg",
+     "thumb": "training/edd/may-jun_thumb.jpg",
+     "or": "ସମ୍ଭାବ୍ୟ ପ୍ରସବ ତାରିଖ କ୍ୟାଲେଣ୍ଡର – ମଇ ଓ ଜୁନ"
+    },
+    {
+     "t": "image",
+     "en": "EDD CALENDAR – JULY & AUGUST",
+     "url": "training/edd/jul-aug.jpg",
+     "thumb": "training/edd/jul-aug_thumb.jpg",
+     "or": "ସମ୍ଭାବ୍ୟ ପ୍ରସବ ତାରିଖ କ୍ୟାଲେଣ୍ଡର – ଜୁଲାଇ ଓ ଅଗଷ୍ଟ"
+    },
+    {
+     "t": "image",
+     "en": "EDD CALENDAR – SEPTEMBER & OCTOBER",
+     "url": "training/edd/sep-oct.jpg",
+     "thumb": "training/edd/sep-oct_thumb.jpg",
+     "or": "ସମ୍ଭାବ୍ୟ ପ୍ରସବ ତାରିଖ କ୍ୟାଲେଣ୍ଡର – ସେପ୍ଟେମ୍ବର ଓ ଅକ୍ଟୋବର"
+    },
+    {
+     "t": "image",
+     "en": "EDD CALENDAR – NOVEMBER & DECEMBER",
+     "url": "training/edd/nov-dec.jpg",
+     "thumb": "training/edd/nov-dec_thumb.jpg",
+     "or": "ସମ୍ଭାବ୍ୟ ପ୍ରସବ ତାରିଖ କ୍ୟାଲେଣ୍ଡର – ନଭେମ୍ବର ଓ ଡିସେମ୍ବର"
+    }
+   ],
+   "or": "ପ୍ରଶିକ୍ଷଣ"
+  },
+  {
    "id": "asha",
    "en": "ASHA Incentive",
    "items": [
@@ -14,6 +119,20 @@
     }
    ],
    "or": "ଆଶା ପ୍ରୋତ୍ସାହନ"
+  },
+  {
+   "id": "asha_compensation",
+   "en": "ASHA Compensation",
+   "items": [
+    {
+     "t": "pdf",
+     "en": "ENHANCED COMPENSATION FOR DEATH & DISABILITY OF ASHA AND EXIT BENEFIT (NHM ODISHA, 05.09.2024)",
+     "url": "docs/asha-compensation.pdf",
+     "thumb": "docs/asha-compensation_cover.jpg",
+     "or": "ଆଶାଙ୍କ ମୃତ୍ୟୁ ଓ ଅକ୍ଷମତା କ୍ଷତିପୂରଣ ଏବଂ ପଦାନ୍ତ ସୁବିଧା"
+    }
+   ],
+   "or": "ଆଶା କ୍ଷତିପୂରଣ"
   },
   {
    "id": "pregnancy",
