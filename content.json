@@ -60,7 +60,14 @@
      "url": "training/eat-right.pdf",
      "thumb": "training/eat-right_cover.jpg",
      "or": "ସଠିକ ଖାଦ୍ୟ – ପ୍ରଶିକ୍ଷଣ ପୁସ୍ତିକା"
-    },
+    }
+   ],
+   "or": "ପ୍ରଶିକ୍ଷଣ"
+  },
+  {
+   "id": "edd",
+   "en": "EDD Calendar",
+   "items": [
     {
      "t": "image",
      "en": "EDD CALENDAR – JANUARY & FEBRUARY",
@@ -104,7 +111,7 @@
      "or": "ସମ୍ଭାବ୍ୟ ପ୍ରସବ ତାରିଖ କ୍ୟାଲେଣ୍ଡର – ନଭେମ୍ବର ଓ ଡିସେମ୍ବର"
     }
    ],
-   "or": "ପ୍ରଶିକ୍ଷଣ"
+   "or": "ସମ୍ଭାବ୍ୟ ପ୍ରସବ ତାରିଖ କ୍ୟାଲେଣ୍ଡର"
   },
   {
    "id": "asha",
