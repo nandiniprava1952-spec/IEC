@@ -291,6 +291,55 @@
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/NRC_Beneficiary_Benefits_Odia.pdf",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/NRC_Beneficiary_Benefits_Odia_cover.jpg",
      "or": "ପୁଷ୍ଟି ପୁନର୍ବାସ କେନ୍ଦ୍ର (NRC) - ହିତାଧିକାରୀ ଆର୍ଥିକ ସୁବିଧା"
+    },
+    {
+     "t": "video",
+     "en": "CARE DURING 0-42 DAYS (HBNC)",
+     "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Care_During_0-42_Days_HBNC.mp4",
+     "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Care_During_0-42_Days_HBNC_cover.jpg",
+     "or": "୦-୪୨ ଦିନ ମଧ୍ୟରେ ଯତ୍ନ (ଏଚ.ବି.ଏନ.ସି)"
+    },
+    {
+     "t": "video",
+     "en": "CARE AT 3 MONTHS OF AGE",
+     "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Care_At_3_Months_Of_Age.mp4",
+     "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Care_At_3_Months_Of_Age_cover.jpg",
+     "or": "୩ ମାସ ବୟସରେ ଯତ୍ନ"
+    },
+    {
+     "t": "video",
+     "en": "CARE DURING 6-15 MONTHS (HBYC)",
+     "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Care_During_6-15_Months_HBYC.mp4",
+     "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Care_During_6-15_Months_HBYC_cover.jpg",
+     "or": "୬-୧୫ ମାସ ମଧ୍ୟରେ ଯତ୍ନ (ଏଚ.ବି.ୱାଇ.ସି)"
+    },
+    {
+     "t": "video",
+     "en": "FPC & KMC FOR LOW BIRTH WEIGHT BABIES",
+     "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/FPC_KMC_To_LBW.mp4",
+     "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/FPC_KMC_To_LBW_cover.jpg",
+     "or": "କମ୍ ଓଜନିଆ ଶିଶୁ ପାଇଁ ଏଫ.ପି.ସି ଓ କେ.ଏମ.ସି"
+    },
+    {
+     "t": "video",
+     "en": "KANGAROO MOTHER CARE (KMC) - TECHNIQUE",
+     "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Kangaroo_Mother_Care_Technique.mp4",
+     "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Kangaroo_Mother_Care_Technique_cover.jpg",
+     "or": "କାଙ୍ଗାରୁ ମାତା ଯତ୍ନ (କେ.ଏମ.ସି) - ପଦ୍ଧତି"
+    },
+    {
+     "t": "video",
+     "en": "INSERTION OF OROGASTRIC TUBE",
+     "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Insertion_Of_Orogastric_Tube.mp4",
+     "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Insertion_Of_Orogastric_Tube_cover.jpg",
+     "or": "ଅରୋଗାଷ୍ଟ୍ରିକ୍ ଟ୍ୟୁବ୍ ପ୍ରବେଶ ପଦ୍ଧତି"
+    },
+    {
+     "t": "video",
+     "en": "HAND HYGIENE",
+     "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Hand_Hygiene.mp4",
+     "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Hand_Hygiene_cover.jpg",
+     "or": "ହାତ ସଫା ରଖିବାର ପଦ୍ଧତି"
     }
    ],
    "or": "ନବଜାତ ଓ ଶିଶୁ ଯତ୍ନ"
@@ -326,6 +375,34 @@
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/World_Breastfeeding_Week_2026.jpg",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/World_Breastfeeding_Week_2026.jpg",
      "or": "ବିଶ୍ୱ ସ୍ତନ୍ୟପାନ ସପ୍ତାହ ୨୦୨୬"
+    },
+    {
+     "t": "video",
+     "en": "COUNSELLING THE MOTHER",
+     "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Counselling_Mother.mp4",
+     "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Counselling_Mother_cover.jpg",
+     "or": "ମାଆଙ୍କୁ ପରାମର୍ଶ ଦେବା"
+    },
+    {
+     "t": "video",
+     "en": "TECHNIQUE OF BREASTFEEDING",
+     "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Technique_Of_Breast_Feeding.mp4",
+     "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Technique_Of_Breast_Feeding_cover.jpg",
+     "or": "ସ୍ତନ୍ୟପାନ କରାଇବାର ସଠିକ୍ ପଦ୍ଧତି"
+    },
+    {
+     "t": "video",
+     "en": "MANUAL EXPRESSION OF BREAST MILK",
+     "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Manual_Expression.mp4",
+     "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Manual_Expression_cover.jpg",
+     "or": "ହାତରେ ସ୍ତନ୍ୟ ଦୁଗ୍ଧ ବାହାର କରିବା"
+    },
+    {
+     "t": "video",
+     "en": "HOW TO FEED THE BABY",
+     "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/How_To_Feed.mp4",
+     "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/How_To_Feed_cover.jpg",
+     "or": "ଶିଶୁକୁ କିପରି ଖୁଆଇବେ"
     }
    ],
    "or": "ସ୍ତନ୍ୟପାନ"
@@ -501,6 +578,34 @@
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/SCD_23_Oct_2025.pdf",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/SCD_23_Oct_2025_cover.jpg",
      "or": "ସିକିଲ୍ ସେଲ୍ ଏବଂ ଥାଲାସେମିଆ"
+    },
+    {
+     "t": "video",
+     "en": "SICKLE CELL DISEASE - FEATURES (40 SEC)",
+     "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Sickle_Cell_Features_40_Sec.mp4",
+     "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Sickle_Cell_Features_40_Sec_cover.jpg",
+     "or": "ସିକିଲ୍ ସେଲ୍ ରୋଗର ଲକ୍ଷଣ (୪୦ ସେକେଣ୍ଡ)"
+    },
+    {
+     "t": "video",
+     "en": "HEALTHY LIFE WITH SICKLE CELL DISEASE (40 SEC)",
+     "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Healthy_Life_With_Sickle_Cell_Disease_40_Sec.mp4",
+     "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Healthy_Life_With_Sickle_Cell_Disease_40_Sec_cover.jpg",
+     "or": "ସିକିଲ୍ ସେଲ୍ ରୋଗରେ ସୁସ୍ଥ ଜୀବନ (୪୦ ସେକେଣ୍ଡ)"
+    },
+    {
+     "t": "video",
+     "en": "SICKLE CELL SCREENING - PREGNANT WOMAN (40 SEC)",
+     "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Pregnant_Woman_Sickle_Cell_40_Sec.mp4",
+     "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Pregnant_Woman_Sickle_Cell_40_Sec_cover.jpg",
+     "or": "ଗର୍ଭବତୀ ମହିଳା ଓ ସିକିଲ୍ ସେଲ୍ ପରୀକ୍ଷା (୪୦ ସେକେଣ୍ଡ)"
+    },
+    {
+     "t": "video",
+     "en": "JAGABANDHU BHOI - SICKLE CELL MITRA",
+     "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Jagabandhu_Bhoi_Sickle_Cell_Mitra.mp4",
+     "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Jagabandhu_Bhoi_Sickle_Cell_Mitra_cover.jpg",
+     "or": "ଜଗବନ୍ଧୁ ଭୋଇ - ସିକିଲ୍ ସେଲ୍ ମିତ୍ର"
     }
    ],
    "or": "ସିକିଲ୍ ସେଲ୍ ଓ ଥାଲାସେମିଆ"
@@ -845,6 +950,13 @@
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/ORS_Zinc_Dosage_By_Age.jpg",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/ORS_Zinc_Dosage_By_Age.jpg",
      "or": "ବୟସ ଅନୁସାରେ ଓ.ଆର.ଏସ୍ ଓ ଜିଙ୍କ୍ ମାତ୍ରା"
+    },
+    {
+     "t": "video",
+     "en": "PREVENTION OF DIARRHOEA",
+     "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Prevention_Of_Diarrhoea.mp4",
+     "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Prevention_Of_Diarrhoea_cover.jpg",
+     "or": "ଡାଇରିଆ ନିବାରଣ"
     }
    ],
    "or": "ଓ.ଆର.ଏସ୍ ଓ ଡାଇରିଆ ପରିଚାଳନା"
@@ -880,6 +992,13 @@
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Pneumonia_Ku_Kale_Daman_Banner.jpg",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Pneumonia_Ku_Kale_Daman_Banner.jpg",
      "or": "ନିମୋନିଆକୁ କଲେ ଦମନ (ବ୍ୟାନର)"
+    },
+    {
+     "t": "video",
+     "en": "PREVENTION OF PNEUMONIA",
+     "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Prevention_Of_Pneumonia.mp4",
+     "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Prevention_Of_Pneumonia_cover.jpg",
+     "or": "ନିମୋନିଆ ନିବାରଣ"
     }
    ],
    "or": "ନିମୋନିଆ ସଚେତନତା"
@@ -964,6 +1083,13 @@
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Hypertension_Causes_Prevention.jpg",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Hypertension_Causes_Prevention.jpg",
      "or": "ଉଚ୍ଚ ରକ୍ତଚାପର କାରଣ ଓ ନିରାକରଣ"
+    },
+    {
+     "t": "video",
+     "en": "MANAGEMENT OF UNDER-5 MALNUTRITION",
+     "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Management_Of_U5_Malnutrition.mp4",
+     "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Management_Of_U5_Malnutrition_cover.jpg",
+     "or": "୫ ବର୍ଷରୁ କମ୍ ଶିଶୁଙ୍କ ଅପପୋଷଣ ପରିଚାଳନା"
     }
    ],
    "or": "ପୋଷଣ"
