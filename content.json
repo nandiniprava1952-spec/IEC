@@ -1103,14 +1103,16 @@
      "en": "POLIO AWARENESS VIDEO",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Polio_Awareness_Video_compressed.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Polio_Awareness_Video_compressed_cover.jpg",
-     "or": "ପୋଲିଓ ସଚେତନତା ଭିଡିଓ"
+     "or": "ପୋଲିଓ ସଚେତନତା ଭିଡିଓ",
+     "topic": "immunization"
     },
     {
      "t": "video",
      "en": "HEALTH AWARENESS VIDEO 1",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Heatstroke_Awareness_Video_1.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Heatstroke_Awareness_Video_1_cover.jpg",
-     "or": "ଅଂଶୁଘାତ ସଚେତନତା ଭିଡିଓ ୧"
+     "or": "ଅଂଶୁଘାତ ସଚେତନତା ଭିଡିଓ ୧",
+     "topic": "heatstroke"
     },
     {
      "t": "video",
@@ -1131,196 +1133,224 @@
      "en": "KANGAROO MOTHER CARE (KMC) AT HOME - DEMONSTRATION",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/KMC_Home.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/KMC_Home_cover.jpg",
-     "or": "କାଙ୍ଗାରୁ ମାତା ଯତ୍ନ (କେ.ଏମ.ସି) - ଘରୋଇ ପ୍ରଦର୍ଶନ"
+     "or": "କାଙ୍ଗାରୁ ମାତା ଯତ୍ନ (କେ.ଏମ.ସି) - ଘରୋଇ ପ୍ରଦର୍ଶନ",
+     "topic": "newborn"
     },
     {
      "t": "video",
      "en": "HBNC/HBYC CHILD DEVELOPMENT - PART 1: Introduction & Danger Signs",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/HBNC_HBYC_Child_Development_Part1.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/HBNC_HBYC_Child_Development_Part1_cover.jpg",
-     "or": "ଶିଶୁ ବିକାଶ - ଭାଗ 1: ପରିଚୟ ଓ ବିପଦ ଲକ୍ଷଣ"
+     "or": "ଶିଶୁ ବିକାଶ - ଭାଗ 1: ପରିଚୟ ଓ ବିପଦ ଲକ୍ଷଣ",
+     "topic": "newborn"
     },
     {
      "t": "video",
      "en": "HBNC/HBYC CHILD DEVELOPMENT - PART 2: 0-3 Months Development",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/HBNC_HBYC_Child_Development_Part2.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/HBNC_HBYC_Child_Development_Part2_cover.jpg",
-     "or": "ଶିଶୁ ବିକାଶ - ଭାଗ 2: ୦-୩ ମାସ ବିକାଶ"
+     "or": "ଶିଶୁ ବିକାଶ - ଭାଗ 2: ୦-୩ ମାସ ବିକାଶ",
+     "topic": "newborn"
     },
     {
      "t": "video",
      "en": "HBNC/HBYC CHILD DEVELOPMENT - PART 3: 3-6 Months Development",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/HBNC_HBYC_Child_Development_Part3.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/HBNC_HBYC_Child_Development_Part3_cover.jpg",
-     "or": "ଶିଶୁ ବିକାଶ - ଭାଗ 3: ୩-୬ ମାସ ବିକାଶ"
+     "or": "ଶିଶୁ ବିକାଶ - ଭାଗ 3: ୩-୬ ମାସ ବିକାଶ",
+     "topic": "newborn"
     },
     {
      "t": "video",
      "en": "HBNC/HBYC CHILD DEVELOPMENT - PART 4: 6-9 Months Development",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/HBNC_HBYC_Child_Development_Part4.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/HBNC_HBYC_Child_Development_Part4_cover.jpg",
-     "or": "ଶିଶୁ ବିକାଶ - ଭାଗ 4: ୬-୯ ମାସ ବିକାଶ"
+     "or": "ଶିଶୁ ବିକାଶ - ଭାଗ 4: ୬-୯ ମାସ ବିକାଶ",
+     "topic": "newborn"
     },
     {
      "t": "video",
      "en": "HBNC/HBYC CHILD DEVELOPMENT - PART 5: 9-12 Months Development",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/HBNC_HBYC_Child_Development_Part5.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/HBNC_HBYC_Child_Development_Part5_cover.jpg",
-     "or": "ଶିଶୁ ବିକାଶ - ଭାଗ 5: ୯-୧୨ ମାସ ବିକାଶ"
+     "or": "ଶିଶୁ ବିକାଶ - ଭାଗ 5: ୯-୧୨ ମାସ ବିକାଶ",
+     "topic": "newborn"
     },
     {
      "t": "video",
      "en": "HBNC/HBYC CHILD DEVELOPMENT - PART 6: 12+ Months",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/HBNC_HBYC_Child_Development_Part6.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/HBNC_HBYC_Child_Development_Part6_cover.jpg",
-     "or": "Counseling Scenarios / ଶିଶୁ ବିକାଶ - ଭାଗ 6: ୧୨+ ମାସ / ପରାମର୍ଶ ପ୍ରସଙ୍ଗ"
+     "or": "Counseling Scenarios / ଶିଶୁ ବିକାଶ - ଭାଗ 6: ୧୨+ ମାସ / ପରାମର୍ଶ ପ୍ରସଙ୍ଗ",
+     "topic": "newborn"
     },
     {
      "t": "video",
      "en": "HOW TO FEED THE BABY",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/How_To_Feed.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/How_To_Feed_cover.jpg",
-     "or": "ଶିଶୁକୁ କିପରି ଖୁଆଇବେ"
+     "or": "ଶିଶୁକୁ କିପରି ଖୁଆଇବେ",
+     "topic": "breastfeeding"
     },
     {
      "t": "video",
      "en": "MANUAL EXPRESSION OF BREAST MILK",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Manual_Expression.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Manual_Expression_cover.jpg",
-     "or": "ହାତରେ ସ୍ତନ୍ୟ ଦୁଗ୍ଧ ବାହାର କରିବା"
+     "or": "ହାତରେ ସ୍ତନ୍ୟ ଦୁଗ୍ଧ ବାହାର କରିବା",
+     "topic": "breastfeeding"
     },
     {
      "t": "video",
      "en": "MATERNAL HEALTH VIDEO",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Maternal_Health_Video.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Maternal_Health_Video_cover.jpg?v=2",
-     "or": "ମାତୃ ସ୍ୱାସ୍ଥ୍ୟ ଭିଡିଓ"
+     "or": "ମାତୃ ସ୍ୱାସ୍ଥ୍ୟ ଭିଡିଓ",
+     "topic": "pregnancy"
     },
     {
      "t": "video",
      "en": "PMSMA VIDEO",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/PMSMA_Video.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/PMSMA_Video_cover.jpg",
-     "or": "ପିଏମଏସଏମଏ ଭିଡିଓ"
+     "or": "ପିଏମଏସଏମଏ ଭିଡିଓ",
+     "topic": "pregnancy"
     },
     {
      "t": "video",
      "en": "ANEMIA AWARENESS VIDEO",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Anemia_Video.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Anemia_Video_cover.jpg",
-     "or": "ରକ୍ତହୀନତା ସଚେତନତା ଭିଡିଓ"
+     "or": "ରକ୍ତହୀନତା ସଚେତନତା ଭିଡିଓ",
+     "topic": "amlan"
     },
     {
      "t": "video",
      "en": "CARE DURING 0-42 DAYS (HBNC)",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Care_During_0-42_Days_HBNC.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Care_During_0-42_Days_HBNC_cover.jpg",
-     "or": "୦-୪୨ ଦିନ ମଧ୍ୟରେ ଯତ୍ନ (ଏଚ.ବି.ଏନ.ସି)"
+     "or": "୦-୪୨ ଦିନ ମଧ୍ୟରେ ଯତ୍ନ (ଏଚ.ବି.ଏନ.ସି)",
+     "topic": "newborn"
     },
     {
      "t": "video",
      "en": "CARE AT 3 MONTHS OF AGE",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Care_At_3_Months_Of_Age.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Care_At_3_Months_Of_Age_cover.jpg",
-     "or": "୩ ମାସ ବୟସରେ ଯତ୍ନ"
+     "or": "୩ ମାସ ବୟସରେ ଯତ୍ନ",
+     "topic": "newborn"
     },
     {
      "t": "video",
      "en": "CARE DURING 6-15 MONTHS (HBYC)",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Care_During_6-15_Months_HBYC.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Care_During_6-15_Months_HBYC_cover.jpg",
-     "or": "୬-୧୫ ମାସ ମଧ୍ୟରେ ଯତ୍ନ (ଏଚ.ବି.ୱାଇ.ସି)"
+     "or": "୬-୧୫ ମାସ ମଧ୍ୟରେ ଯତ୍ନ (ଏଚ.ବି.ୱାଇ.ସି)",
+     "topic": "newborn"
     },
     {
      "t": "video",
      "en": "FPC & KMC FOR LOW BIRTH WEIGHT BABIES",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/FPC_KMC_To_LBW.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/FPC_KMC_To_LBW_cover.jpg",
-     "or": "କମ୍ ଓଜନିଆ ଶିଶୁ ପାଇଁ ଏଫ.ପି.ସି ଓ କେ.ଏମ.ସି"
+     "or": "କମ୍ ଓଜନିଆ ଶିଶୁ ପାଇଁ ଏଫ.ପି.ସି ଓ କେ.ଏମ.ସି",
+     "topic": "newborn"
     },
     {
      "t": "video",
      "en": "KANGAROO MOTHER CARE (KMC) - TECHNIQUE",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Kangaroo_Mother_Care_Technique.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Kangaroo_Mother_Care_Technique_cover.jpg",
-     "or": "କାଙ୍ଗାରୁ ମାତା ଯତ୍ନ (କେ.ଏମ.ସି) - ପଦ୍ଧତି"
+     "or": "କାଙ୍ଗାରୁ ମାତା ଯତ୍ନ (କେ.ଏମ.ସି) - ପଦ୍ଧତି",
+     "topic": "newborn"
     },
     {
      "t": "video",
      "en": "INSERTION OF OROGASTRIC TUBE",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Insertion_Of_Orogastric_Tube.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Insertion_Of_Orogastric_Tube_cover.jpg",
-     "or": "ଅରୋଗାଷ୍ଟ୍ରିକ୍ ଟ୍ୟୁବ୍ ପ୍ରବେଶ ପଦ୍ଧତି"
+     "or": "ଅରୋଗାଷ୍ଟ୍ରିକ୍ ଟ୍ୟୁବ୍ ପ୍ରବେଶ ପଦ୍ଧତି",
+     "topic": "newborn"
     },
     {
      "t": "video",
      "en": "HAND HYGIENE",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Hand_Hygiene.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Hand_Hygiene_cover.jpg",
-     "or": "ହାତ ସଫା ରଖିବାର ପଦ୍ଧତି"
+     "or": "ହାତ ସଫା ରଖିବାର ପଦ୍ଧତି",
+     "topic": "newborn"
     },
     {
      "t": "video",
      "en": "COUNSELLING THE MOTHER",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Counselling_Mother.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Counselling_Mother_cover.jpg",
-     "or": "ମାଆଙ୍କୁ ପରାମର୍ଶ ଦେବା"
+     "or": "ମାଆଙ୍କୁ ପରାମର୍ଶ ଦେବା",
+     "topic": "breastfeeding"
     },
     {
      "t": "video",
      "en": "TECHNIQUE OF BREASTFEEDING",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Technique_Of_Breast_Feeding.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Technique_Of_Breast_Feeding_cover.jpg",
-     "or": "ସ୍ତନ୍ୟପାନ କରାଇବାର ସଠିକ୍ ପଦ୍ଧତି"
+     "or": "ସ୍ତନ୍ୟପାନ କରାଇବାର ସଠିକ୍ ପଦ୍ଧତି",
+     "topic": "breastfeeding"
     },
     {
      "t": "video",
      "en": "SICKLE CELL DISEASE - FEATURES (40 SEC)",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Sickle_Cell_Features_40_Sec.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Sickle_Cell_Features_40_Sec_cover.jpg",
-     "or": "ସିକିଲ୍ ସେଲ୍ ରୋଗର ଲକ୍ଷଣ (୪୦ ସେକେଣ୍ଡ)"
+     "or": "ସିକିଲ୍ ସେଲ୍ ରୋଗର ଲକ୍ଷଣ (୪୦ ସେକେଣ୍ଡ)",
+     "topic": "scd"
     },
     {
      "t": "video",
      "en": "HEALTHY LIFE WITH SICKLE CELL DISEASE (40 SEC)",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Healthy_Life_With_Sickle_Cell_Disease_40_Sec.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Healthy_Life_With_Sickle_Cell_Disease_40_Sec_cover.jpg",
-     "or": "ସିକିଲ୍ ସେଲ୍ ରୋଗରେ ସୁସ୍ଥ ଜୀବନ (୪୦ ସେକେଣ୍ଡ)"
+     "or": "ସିକିଲ୍ ସେଲ୍ ରୋଗରେ ସୁସ୍ଥ ଜୀବନ (୪୦ ସେକେଣ୍ଡ)",
+     "topic": "scd"
     },
     {
      "t": "video",
      "en": "SICKLE CELL SCREENING - PREGNANT WOMAN (40 SEC)",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Pregnant_Woman_Sickle_Cell_40_Sec.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Pregnant_Woman_Sickle_Cell_40_Sec_cover.jpg",
-     "or": "ଗର୍ଭବତୀ ମହିଳା ଓ ସିକିଲ୍ ସେଲ୍ ପରୀକ୍ଷା (୪୦ ସେକେଣ୍ଡ)"
+     "or": "ଗର୍ଭବତୀ ମହିଳା ଓ ସିକିଲ୍ ସେଲ୍ ପରୀକ୍ଷା (୪୦ ସେକେଣ୍ଡ)",
+     "topic": "scd"
     },
     {
      "t": "video",
      "en": "JAGABANDHU BHOI - SICKLE CELL MITRA",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Jagabandhu_Bhoi_Sickle_Cell_Mitra.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Jagabandhu_Bhoi_Sickle_Cell_Mitra_cover.jpg",
-     "or": "ଜଗବନ୍ଧୁ ଭୋଇ - ସିକିଲ୍ ସେଲ୍ ମିତ୍ର"
+     "or": "ଜଗବନ୍ଧୁ ଭୋଇ - ସିକିଲ୍ ସେଲ୍ ମିତ୍ର",
+     "topic": "scd"
     },
     {
      "t": "video",
      "en": "PREVENTION OF DIARRHOEA",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Prevention_Of_Diarrhoea.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Prevention_Of_Diarrhoea_cover.jpg",
-     "or": "ଡାଇରିଆ ନିବାରଣ"
+     "or": "ଡାଇରିଆ ନିବାରଣ",
+     "topic": "ors_diarrhea"
     },
     {
      "t": "video",
      "en": "PREVENTION OF PNEUMONIA",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Prevention_Of_Pneumonia.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Prevention_Of_Pneumonia_cover.jpg",
-     "or": "ନିମୋନିଆ ନିବାରଣ"
+     "or": "ନିମୋନିଆ ନିବାରଣ",
+     "topic": "pneumonia"
     },
     {
      "t": "video",
      "en": "MANAGEMENT OF UNDER-5 MALNUTRITION",
      "url": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Management_Of_U5_Malnutrition.mp4",
      "thumb": "https://cdn.jsdelivr.net/gh/nandiniprava1952-spec/IEC@main/Management_Of_U5_Malnutrition_cover.jpg",
-     "or": "୫ ବର୍ଷରୁ କମ୍ ଶିଶୁଙ୍କ ଅପପୋଷଣ ପରିଚାଳନା"
+     "or": "୫ ବର୍ଷରୁ କମ୍ ଶିଶୁଙ୍କ ଅପପୋଷଣ ପରିଚାଳନା",
+     "topic": "nutrition"
     }
    ],
    "or": "ଭିଡିଓ ଗ୍ୟାଲେରୀ"

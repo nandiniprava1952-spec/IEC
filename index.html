@@ -63,7 +63,8 @@ main{padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env
 .lg{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}.lg button{min-height:40px;padding:6px 16px;border-radius:999px;border:2px solid var(--pri);background:transparent;color:var(--pri);font:700 .95rem system-ui,sans-serif;cursor:pointer}.lg button.on{background:var(--pri);color:#fff}
 header,.pvb{background:#1f5fbf}
 #ttl{cursor:pointer}
-.net{display:inline-flex;align-items:center;gap:6px;flex:none;white-space:nowrap;font:700 11px/1 system-ui,sans-serif;padding:6px 9px;border-radius:99px;background:rgba(0,0,0,.28);color:#fff}.net i{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.35);transition:background .25s,box-shadow .25s}.net.off i{background:#facc15;box-shadow:0 0 0 3px rgba(250,204,21,.35)}</style></head><body>
+.net{display:inline-flex;align-items:center;gap:6px;flex:none;white-space:nowrap;font:700 11px/1 system-ui,sans-serif;padding:6px 9px;border-radius:99px;background:rgba(0,0,0,.28);color:#fff}.net i{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.35);transition:background .25s,box-shadow .25s}.net.off i{background:#facc15;box-shadow:0 0 0 3px rgba(250,204,21,.35)}.vg{margin-bottom:14px}.vgh{display:flex;align-items:center;gap:10px;margin:6px 0 8px;padding:8px 12px;border-radius:12px;background:var(--pri);color:#fff;cursor:pointer}.vgh .ic{font-size:1.4rem}.vgt{flex:1;min-width:0}.vgt b{display:block;font-size:1.05rem;line-height:1.25}.vgt small{display:block;font-size:.75rem;opacity:.85}.cnt2{min-width:24px;height:24px;border-radius:12px;background:#fff;color:var(--pri);font:700 .8rem/24px system-ui,sans-serif;text-align:center}.chev{font-size:1.5rem;line-height:1}
+</style></head><body>
 <div id="cover"><img class="fg" src="icons/cover-full.jpg" alt="ASHA workers"><img class="fg" src="icons/cover-asha-cycle.jpg" alt="ASHA worker on a bicycle"><div class="cv"><div class="ov"><h3>ସତର୍କ ବାଣୀ</h3><h2>SATARK TIPS</h2><p>by ଆଶା (ASHA)</p></div><button id="go">Open / ଖୋଲନ୍ତୁ</button><button id="cinst" hidden>Install app / ଆପ୍ ଇନଷ୍ଟଲ୍ କରନ୍ତୁ</button></div></div>
 <div id="stoast" hidden></div>
 <header><button id="back" hidden aria-label="Back">←</button><h1 id="ttl">ସତର୍କ ବାଣୀ/SATARK TIPS</h1><span id="net" class="net" role="status" aria-live="polite"><i></i><b>Online</b></span><button id="home" aria-label="Home" title="Home">🏠</button><button id="inst" hidden title="Install app" aria-label="Install app">📲</button><button id="save" title="Save for offline" aria-label="Save for offline">⬇</button></header>
@@ -100,7 +101,14 @@ function home(){
 }
 function section(id){
   const s=D.sections.find(x=>x.id===id);if(!s)return home();
-  $('#ttl').textContent=s.en;app.innerHTML=`<p class=ortl>${esc(s.or)}</p><div id=list>${s.items.map(itemHTML).join('')}</div>`;bind(app,s.items);
+  $('#ttl').textContent=s.en;
+  if(s.id==='video_gallery'){ // group videos by the home-screen topics (same order as the home grid)
+    const g=D.sections.filter(x=>s.items.some(i=>i.topic===x.id)).map(x=>({x,v:s.items.filter(i=>i.topic===x.id)})),o=s.items.filter(i=>!i.topic||!D.sections.some(x=>x.id===i.topic));
+    if(o.length)g.push({x:{id:'',en:'Other Videos',or:'ଅନ୍ୟାନ୍ୟ ଭିଡିଓ'},v:o});
+    app.innerHTML=`<p class=ortl>${esc(s.or)}</p>`+g.map(({x,v})=>`<div class=vg><div class=vgh${x.id?` data-go="${x.id}" role=link tabindex=0`:''}><span class=ic>${x.id?(ICON[x.id]||'📁'):'🎬'}</span><span class=vgt><b>${esc(x.or)}</b><small>${esc(x.en)}</small></span><span class=cnt2>${v.length}</span>${x.id?'<span class=chev>›</span>':''}</div>${v.map(itemHTML).join('')}</div>`).join('');
+    app.querySelectorAll('.vgh[data-go]').forEach(e=>{const go=()=>location.hash='s='+e.dataset.go;e.onclick=go;e.onkeydown=ev=>{if(ev.key==='Enter')go()}});
+    bind(app,s.items);return}
+  app.innerHTML=`<p class=ortl>${esc(s.or)}</p><div id=list>${s.items.map(itemHTML).join('')}</div>`;bind(app,s.items);
 }
 function itemHTML(i,n){
   const th=i.thumb?`<img class=th loading=lazy src="${esc(i.thumb)}" alt="" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'th',textContent:'${TI[i.t]}'}))">`:`<div class=th>${TI[i.t]}</div>`;
