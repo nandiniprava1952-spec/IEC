@@ -3,10 +3,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>ସତର୍କ ବାଣୀ/SATARK TIPS</title>
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<meta name="theme-color" content="#1f5fbf" id="tc">
+<meta name="theme-color" content="#1f5fbf" id="tc"><script>try{var _t=localStorage.getItem("satark-theme");if(_t==="light"||_t==="dark")document.documentElement.dataset.theme=_t}catch(e){}</script>
 <style>
 :root{--bg:#f4f7f6;--card:#fff;--tx:#14211f;--mut:#5b6b68;--pri:#1f5fbf;--bd:#dbe4e2}
 @media(prefers-color-scheme:dark){:root{--bg:#10181a;--card:#182326;--tx:#e8f0ee;--mut:#9db0ac;--pri:#5b9bf0;--bd:#2a3a3d}}
+@media(prefers-color-scheme:dark){:root[data-theme=light]{--bg:#f4f7f6;--card:#fff;--tx:#14211f;--mut:#5b6b68;--pri:#1f5fbf;--bd:#dbe4e2}}
+:root[data-theme=dark]{--bg:#10181a;--card:#182326;--tx:#e8f0ee;--mut:#9db0ac;--pri:#5b9bf0;--bd:#2a3a3d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+#thm{position:fixed;right:12px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:25;width:46px;height:46px;border-radius:50%;border:2px solid var(--pri);background:var(--card);color:var(--tx);font-size:1.3rem;line-height:1;display:grid;place-items:center;padding:0;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+#pv[style*=flex]~#thm,#lb[style*=block]~#thm{display:none}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.4 "Noto Sans Oriya",Kalinga,system-ui,sans-serif;padding-bottom:env(safe-area-inset-bottom)}
 header{position:sticky;top:0;z-index:5;background:var(--pri);color:#fff;padding:calc(10px + env(safe-area-inset-top)) 14px 10px;display:flex;gap:10px;align-items:center}
 header h1{font-size:1.05rem;margin:0;flex:1}header button{background:#fff3;color:#fff;border:0;border-radius:8px;padding:6px 10px;font-size:1rem}
@@ -175,4 +180,4 @@ async function contentChanged(){if(!navigator.onLine||!CJ)return false;try{const
 // updates: ring + "Downloading update…" -> "Update available" [Update | Later] -> "Installing update…" -> restart -> "Updated"
 UpdateKit.init({id:'satark',sw:'sw.js',accent:'#1f5fbf',accentDark:'#5b9bf0',lang:()=>'both',extraCheck:contentChanged});
 init();
-</script><script src="share-qr.js" data-name="SATARK TIPS" data-accent="#1f5fbf" data-bottom="16px"></script></body></html>
+</script><button id="thm" type="button" aria-label="Change theme / ଥିମ୍ ବଦଳାନ୍ତୁ" title="Theme / ଥିମ୍"></button><script>(function(){var b=document.getElementById("thm"),r=document.documentElement,m=matchMedia("(prefers-color-scheme: dark)");function cur(){return r.dataset.theme||(m.matches?"dark":"light")}function paint(){b.textContent=cur()==="dark"?"☀️":"🌙"}b.onclick=function(){var n=cur()==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("satark-theme",n)}catch(e){}paint()};try{m.addEventListener("change",paint)}catch(e){}paint()})()</script><script src="share-qr.js" data-name="SATARK TIPS" data-accent="#1f5fbf" data-bottom="16px"></script></body></html>
