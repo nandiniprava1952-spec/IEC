@@ -33,6 +33,7 @@
   var RESTART_FALLBACK = 8000;        // reload anyway if the new worker never reports in
   var DONE_TTL = 2 * 60 * 1000;       // "Updated" message only if the restart was just now
   var DONE_SHOWN = 4500;
+  var SNOOZE = 12 * 60 * 60 * 1000;   // "Later" hides the card for this long (a newer version still shows at once)
   var RING = 113.1;                   // circumference for r = 18
 
   var T = {
@@ -48,6 +49,9 @@
   var card, ring, pctEl, title, sub, btns, goBtn, laterBtn, toast, toastA, toastB, toastTimer;
 
   function noop() {}
+  function snoozeKey() { return 'upk-later:' + (opts.id || location.pathname); }
+  function snoozed() { try { var t = +localStorage.getItem(snoozeKey()); return !!t && Date.now() - t < SNOOZE; } catch (e) { return false; } }
+  function setSnooze(on) { try { if (on) localStorage.setItem(snoozeKey(), String(Date.now())); else localStorage.removeItem(snoozeKey()); } catch (e) {} }
   function flagKey() { return 'upk-updated:' + (opts.id || location.pathname); }
   function lang() { try { return (opts.lang && opts.lang()) || 'en'; } catch (e) { return 'en'; } }
   function lines(k) { var l = lang(); return l === 'or' ? [T.or[k]] : l === 'both' ? [T.en[k], T.or[k]] : [T.en[k]]; }
@@ -102,7 +106,7 @@
     goBtn = el('button', 'upk-go', btns); goBtn.type = 'button';
     laterBtn = el('button', 'upk-later', btns); laterBtn.type = 'button';
     goBtn.addEventListener('click', doUpdate);
-    laterBtn.addEventListener('click', function () { if (state === 'ready') { state = 'idle'; render(); } });
+    laterBtn.addEventListener('click', function () { if (state === 'ready') { setSnooze(true); state = 'idle'; render(); } });
     document.body.appendChild(card);
 
     toast = el('div', 'upk-toast'); toast.setAttribute('role', 'status'); toast.setAttribute('aria-live', 'polite');
@@ -143,7 +147,7 @@
 
   function doUpdate() {
     if (state !== 'ready') return;
-    state = 'installing'; installStart = Date.now(); render();
+    setSnooze(false); state = 'installing'; installStart = Date.now(); render();
     try { localStorage.setItem(flagKey(), String(Date.now())); } catch (e) {}
     var w = reg && reg.waiting;
     if (w) {
@@ -169,7 +173,7 @@
   function watch(w) {
     if (!w || !navigator.serviceWorker.controller) return;   // first install: nothing to update
     if (state === 'installing') return;
-    if (state !== 'downloading') { pct = 0; curV = null; state = 'downloading'; render(); }
+    if (state !== 'downloading') { pct = 0; curV = null; state = 'downloading'; setSnooze(false); render(); }
     w.addEventListener('statechange', function () { onWorkerState(w); });
     onWorkerState(w);
   }
@@ -191,12 +195,12 @@
     last = now;
     if (!reg) return;
     if (state === 'downloading' && !reg.installing && !reg.waiting) { state = 'idle'; render(); }   // download died: reset
-    if (state === 'idle' && reg.waiting && navigator.serviceWorker.controller) toReady();   // downloaded earlier, not installed yet
+    if (state === 'idle' && reg.waiting && navigator.serviceWorker.controller && !snoozed()) toReady();   // downloaded earlier, not installed yet
     if (!navigator.onLine) return;
     reg.update().catch(noop);
     if (opts.extraCheck) {
       Promise.resolve().then(opts.extraCheck).then(function (has) {
-        if (has && state === 'idle') toReady();
+        if (has && state === 'idle' && !snoozed()) toReady();
       }).catch(noop);
     }
   }
